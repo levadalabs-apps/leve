@@ -1,0 +1,21 @@
+{%- comment -%}
+In place of the theme's own page. That one calls every page English and loads a script from another company.
+This one loads nothing from anywhere else.
+{%- endcomment -%}
+{%- assign language = page.lang | default: site.lang -%}
+{%- if language == "pt-PT" -%}{%- assign home = "/pt/" -%}{%- else -%}{%- assign home = "/" -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ language }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | default: site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      {% if page.url != home %}<p><a href="{{ home | relative_url }}">← Leve</a></p>{% endif %}
+      {{ content }}
+    </div>
+  </body>
+</html>
