@@ -5,7 +5,7 @@ title: Questions and answers · Leve
 # Questions and answers
 
 ### Does Leve delete my photos straight away?
-No. Swiping left only puts a photo in your **pile**. Nothing leaves your gallery until you open the pile, tap **Move to trash** and confirm in Android's own dialog.
+No. Swiping left only marks a photo to delete. Nothing leaves your gallery until you open **To delete**, tap **Move to trash** and confirm in Android's own dialog.
 
 ### Where do deleted photos go? Can I get them back?
 To your phone's trash (in most gallery apps, "Recently deleted"). You can restore them there for 30 days. After that, your phone deletes them for good.
@@ -26,7 +26,7 @@ No. Leve has no internet permission at all, no ads, no analytics and no account.
 Photos taken within a few seconds that look almost the same, like the five you take to get one good one. Leve shows them together so you can tap the ones to keep. It never picks for you.
 
 ### What are "spare copies"?
-Exact copies of the same photo, saved more than once (often from Download or WhatsApp folders). Leve shows each set so you can check before moving the spares to your pile. One of each always stays.
+Exact copies of the same photo, saved more than once (often from Download or WhatsApp folders). Leve shows each set so you can check before marking the spares to delete. One of each always stays.
 
 ### What happens if I reinstall Leve or change phones?
 Your photos aren't affected. Leve's progress (what you've already decided) is kept only on your phone, so after a reinstall or on a new phone, you start your months again.

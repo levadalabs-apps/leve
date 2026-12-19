@@ -6,7 +6,7 @@ lang: pt-PT
 # Perguntas e respostas
 
 ### O Leve apaga as fotos logo?
-Não. Deslizar para a esquerda só põe a foto na **pilha**. Nada sai da galeria até abrir a pilha, tocar em **Mover para o lixo** e confirmar na janela do próprio Android.
+Não. Deslizar para a esquerda só marca a foto para apagar. Nada sai da galeria até abrir **Para apagar**, tocar em **Mover para o lixo** e confirmar na janela do próprio Android.
 
 ### Para onde vão as fotos apagadas? Posso recuperá-las?
 Para o lixo do telemóvel (na maioria das galerias, "Eliminados recentemente"). Pode recuperá-las aí durante 30 dias. Depois disso, o telemóvel apaga-as de vez.
@@ -27,7 +27,7 @@ Não. O Leve não tem permissão de internet, nem anúncios, nem análises, nem 
 Fotos tiradas com poucos segundos de diferença e quase iguais, como as cinco que tira para ficar com uma boa. O Leve mostra-as juntas para tocar nas que quer manter. Nunca escolhe por si.
 
 ### O que são "cópias a mais"?
-Cópias exatas da mesma foto, guardadas mais do que uma vez (muitas vezes nas pastas Download ou WhatsApp). O Leve mostra cada conjunto para confirmar antes de mover as cópias para a pilha. Uma de cada fica sempre.
+Cópias exatas da mesma foto, guardadas mais do que uma vez (muitas vezes nas pastas Download ou WhatsApp). O Leve mostra cada conjunto para confirmar antes de marcar as cópias para apagar. Uma de cada fica sempre.
 
 ### O que acontece se reinstalar o Leve ou mudar de telemóvel?
 As fotos não são afetadas. O progresso do Leve (o que já decidiu) fica só no telemóvel, por isso, depois de reinstalar ou num telemóvel novo, recomeça os meses.

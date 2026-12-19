@@ -5,7 +5,7 @@ lang: pt-PT
 
 # Política de privacidade
 
-*Última atualização: 18 de dezembro de 2026*
+*Última atualização: 19 de dezembro de 2026*
 
 O Leve é uma app para Android que ajuda a limpar fotos, feita pela Levada Labs, nome comercial de Djalmo Anielo Câmara Vieira, Madeira, Portugal ("nós"). Esta página explica, de forma simples, o que o Leve faz com as suas informações. Em resumo: **as suas fotos nunca saem do telemóvel e não recolhemos quaisquer dados sobre si.**
 
@@ -17,7 +17,7 @@ Para organizar as fotos por mês e ajudar a limpá-las, o Leve pede ao Android a
 
 Tudo acontece no seu telemóvel:
 
-- **As suas decisões** (manter, pilha, não sei), o progresso em cada mês e as definições ficam guardados no armazenamento do próprio Leve, no telemóvel.
+- **As suas decisões** (manter, apagar, não sei), o progresso em cada mês e as definições ficam guardados no armazenamento do próprio Leve, no telemóvel.
 - **Fotos semelhantes e cópias:** o Leve compara as fotos no telemóvel para encontrar fotos quase iguais e cópias exatas. Os resultados ficam guardados no telemóvel, para não ter de as comparar outra vez.
 - Esta informação **não** entra na cópia de segurança na nuvem nem passa para um telemóvel novo. É apagada quando desinstala o Leve.
 

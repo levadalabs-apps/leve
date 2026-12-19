@@ -4,7 +4,7 @@ title: Privacy policy · Leve
 
 # Privacy policy
 
-*Last updated: 18 December 2026*
+*Last updated: 19 December 2026*
 
 Leve is a photo cleaner for Android made by Levada Labs, the trade name of Djalmo Anielo Câmara Vieira, Madeira, Portugal ("we"). This page explains, in plain words, what Leve does with your information. The short version: **your photos never leave your phone, and we don't collect any data about you.**
 
@@ -16,7 +16,7 @@ To sort your photos by month and help you clear them out, Leve asks Android for 
 
 Everything happens on your phone:
 
-- **Your decisions** (keep, pile, not sure), your progress through each month and your settings are saved in Leve's own storage on your phone.
+- **Your decisions** (keep, delete, not sure), your progress through each month and your settings are saved in Leve's own storage on your phone.
 - **Similar shots and copies:** Leve compares photos on your phone to find near-identical shots and exact copies. The results are saved on your phone so it doesn't have to compare them again.
 - This information is **not** included in your phone's cloud backup or when you move to a new phone. It's deleted when you uninstall Leve.
 
