@@ -9,10 +9,10 @@ lang: pt-PT
 Não. Deslizar para a esquerda só marca a foto para apagar. Nada sai da galeria até abrir **Para apagar**, tocar em **Mover para o lixo** e confirmar na janela do próprio Android.
 
 ### Para onde vão as fotos apagadas? Posso recuperá-las?
-Para o lixo do telemóvel (na maioria das galerias, "Eliminados recentemente"). Pode recuperá-las aí durante 30 dias. Depois disso, o telemóvel apaga-as de vez.
+Para o lixo do telemóvel. Procure na app da galeria por "Lixo", "Reciclagem" ou "Eliminados recentemente". Pode recuperá-las aí durante cerca de 30 dias. Depois disso, o telemóvel apaga-as de vez.
 
 ### Porque é que o espaço ocupado não diminuiu?
-As fotos no lixo continuam a ocupar espaço até serem apagadas de vez, ao fim de 30 dias. Para recuperar o espaço mais cedo, esvazie o lixo na app da galeria.
+As fotos no lixo continuam a ocupar espaço até serem apagadas de vez, ao fim de 30 dias. Pode esvaziar o lixo na app da galeria, mas em alguns telemóveis isso também apaga as cópias no Google Fotos. Se conta com elas, confirme primeiro lá.
 
 ### E a cópia de segurança no Google Fotos?
 O Leve usa o lixo do próprio Android. Apagar uma foto no telemóvel não remove necessariamente a cópia no Google Fotos, e em alguns telemóveis remove, por vezes dias depois; depende do telemóvel e das definições do Google Fotos. Para ter a certeza, veja no Google Fotos: apague lá a foto se a quiser apagada de todo (isso também liberta espaço na sua conta Google), e mantenha-a lá se conta com essa cópia.

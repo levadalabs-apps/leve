@@ -8,10 +8,10 @@ title: Questions and answers · Leve
 No. Swiping left only marks a photo to delete. Nothing leaves your gallery until you open **To delete**, tap **Move to trash** and confirm in Android's own dialog.
 
 ### Where do deleted photos go? Can I get them back?
-To your phone's trash (in most gallery apps, "Recently deleted"). You can restore them there for 30 days. After that, your phone deletes them for good.
+To your phone's trash. Look in your gallery app for "Trash", "Bin" or "Recently deleted". You can restore them there for about 30 days. After that, your phone deletes them for good.
 
 ### Why hasn't my storage gone down?
-Photos in the trash still take up space until they're deleted for good, after 30 days. To get the space back sooner, empty the trash in your gallery app.
+Photos in the trash still take up space until they're deleted for good, after 30 days. You can empty the trash yourself in your gallery app, but on some phones that also deletes the copies in Google Photos. If you rely on those, check there first.
 
 ### What about my Google Photos backup?
 Leve uses Android's own trash. Deleting a photo on your phone doesn't necessarily remove its Google Photos backup, and on some phones it does, sometimes days later; it depends on your phone and your Google Photos settings. To be sure, check Google Photos: delete a photo there if you want it gone everywhere (that also frees your Google storage), and keep it there if you rely on the backup.
